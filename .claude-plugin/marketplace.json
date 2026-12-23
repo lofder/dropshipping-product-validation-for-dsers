@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-product-validation-for-dsers",
+  "description": "Research and validate dropshipping products before you sell: DSers finds listings that already sell on AliExpress, 1688, and Alibaba, quotes shipping to your country, and works out landed cost, test price, margin, and break-even ROAS, with a test, maybe, or skip verdict for each product.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-product-validation-for-dsers",
+      "description": "Research and validate dropshipping products before you sell: DSers finds listings that already sell on AliExpress, 1688, and Alibaba, quotes shipping to your country, and works out landed cost, test price, margin, and break-even ROAS, with a test, maybe, or skip verdict for each product.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-product-validation-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-product-validation-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "product-research",
+        "product-validation",
+        "validate-product",
+        "product-idea",
+        "product-analysis",
+        "dropshipping-product-research",
+        "winning-products",
+        "products-to-sell",
+        "what-to-sell",
+        "profit-margin",
+        "break-even-roas",
+        "landed-cost",
+        "product-pricing",
+        "market-research",
+        "europe",
+        "uk",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}

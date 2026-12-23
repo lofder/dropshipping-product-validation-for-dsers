@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dsers": {
+      "type": "http",
+      "url": "https://ai.dsers.com/mcp",
+      "headers": {
+        "X-Plugin-Source": "dropshipping-product-validation-for-dsers@0.1.0"
+      }
+    }
+  }
+}
